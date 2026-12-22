@@ -1,9 +1,10 @@
-
 # GameStore
 
 Tienda de videojuegos ficticia desarrollada como proyecto académico para la asignatura de Implantación de Aplicaciones Web (IAW), correspondiente al Grado Superior de Desarrollo de Aplicaciones Web (DAW).
 
 El proyecto consiste en una aplicación web que simula la experiencia de una tienda digital mediante un catálogo interactivo, fichas de videojuegos y un carrito de compra.
+
+🎮 [**Ver demo online**](https://thesechas.github.io/GameStore/) · [Ver código fuente](https://github.com/TheSechas/GameStore)
 
 ## Funcionalidades
 
@@ -24,6 +25,19 @@ El proyecto consiste en una aplicación web que simula la experiencia de una tie
 - **PHP:** desarrollo de las páginas de registro, inicio de sesión y gestión de sesiones.
 - **MySQL / PDO:** código de conexión y consultas previsto para la gestión de usuarios.
 - **Font Awesome:** iconografía de la interfaz.
+
+## Demo online
+
+La aplicación está publicada mediante GitHub Pages como demostración de la interfaz y las funcionalidades desarrolladas en el frontend.
+
+**Limitaciones de la versión publicada:**
+
+- GitHub Pages no ejecuta código PHP ni proporciona un servidor MySQL, por lo que el registro, el inicio de sesión y la gestión de sesiones no están disponibles.
+- El formulario de contacto valida los campos y muestra una confirmación simulada, pero no envía mensajes.
+- El proceso de compra es simulado y no incluye pasarela de pago ni gestión real de pedidos.
+- El carrito utiliza `localStorage`, por lo que los datos se almacenan localmente en el navegador.
+
+El repositorio conserva los archivos PHP desarrollados durante el proyecto, aunque su funcionamiento requiere un entorno de servidor compatible.
 
 ## Estructura del proyecto
 
@@ -68,7 +82,7 @@ GameStore/
 - El carrito almacena los productos en el almacenamiento local del navegador (`localStorage`).
 - El proceso de compra es simulado y no incluye pasarela de pago ni gestión real de pedidos.
 - El formulario de contacto valida los campos, pero no realiza un envío real.
-- Las páginas de usuarios incluyen código PHP de prueba; no se garantiza que el registro y la autenticación estén operativos en un entorno configurado.
+- Las páginas de usuarios incluyen código PHP de prueba; su funcionamiento requiere un entorno PHP y una base de datos correctamente configurados.
 
 ## Autor
 
