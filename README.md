@@ -1,6 +1,6 @@
 # GameStore
 
-Tienda de videojuegos ficticia desarrollada como proyecto académico para la asignatura de Implantación de Aplicaciones Web (IAW), correspondiente al Grado Superior de Desarrollo de Aplicaciones Web (DAW).
+Tienda de videojuegos ficticia desarrollada como proyecto académico para la asignatura de Implantación de Aplicaciones Web (IAW), correspondiente al Grado Superior de Administración de Sistemas Informáticos en Red (ASIR).
 
 El proyecto consiste en una aplicación web que simula la experiencia de una tienda digital mediante un catálogo interactivo, fichas de videojuegos y un carrito de compra.
 
@@ -88,5 +88,5 @@ GameStore/
 
 **Sergio González García**
 
-Proyecto académico — Desarrollo de Aplicaciones Web (DAW).
+Proyecto académico — Administración de Sistemas Informáticos en Red (ASIR).
 
